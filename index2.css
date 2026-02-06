@@ -1,0 +1,149 @@
+body {
+	background-color: #f0f2f5;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 100vh;
+	margin: 0;
+	font-family: Arial, sans-serif;
+	user-select: none;
+}
+
+.remote {
+	background-color: #f4f4f4;
+	width: 280px;
+	height: 600px;
+	border-radius: 30px;
+	border: 1px solid #dcdcdc;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+	padding: 20px;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.screen-container {
+	width: 100%;
+	background-color: #cbbba0;
+	height: 190px;
+	border-radius: 10px;
+	border: 2px solid #b3a58d;
+	margin-bottom: 25px;
+	padding: 10px;
+	box-sizing: border-box;
+	color: #000;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	transition: 0.3s ease;
+}
+
+.screen-off {
+	opacity: 0.2;
+	filter: grayscale(1);
+}
+
+.remote.off .buttons-area button:not(.power-btn) {
+	pointer-events: none;
+	opacity: 0.5;
+}
+
+.screen-top {
+	display: flex;
+	justify-content: space-between;
+	border-bottom: 1px solid #a89b85;
+	padding-bottom: 5px;
+}
+
+.mode-icon {
+	font-size: 28px;
+}
+
+.main-info {
+	text-align: right;
+}
+
+.fan-status {
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.temperature {
+	font-size: 55px;
+	font-weight: 500;
+}
+
+.unit {
+	font-size: 18px;
+}
+
+.screen-bottom {
+	text-align: center;
+	font-size: 22px;
+}
+
+.buttons-area {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+.row {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.btn {
+	background-color: #e6e6e6;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	cursor: pointer;
+	font-size: 13px;
+	font-weight: bold;
+	color: #333;
+	transition: 0.1s;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	box-shadow: 0 2px 0 #bbb;
+}
+
+.btn:active {
+	transform: translateY(2px);
+	box-shadow: none;
+	background-color: #d4d4d4;
+}
+
+.row-1 .btn {
+	width: 45px;
+	height: 45px;
+	border-radius: 50%;
+}
+
+.power-btn {
+	border: 2px solid #666;
+	font-size: 20px;
+}
+
+.row-2 {
+	justify-content: center;
+	gap: 25px;
+}
+
+.row-2 .btn {
+	width: 65px;
+	height: 50px;
+	font-size: 28px;
+}
+
+.btn-rect {
+	width: 72px;
+	height: 38px;
+}
+
+.two-btn-row .btn {
+	width: 100px;
+}

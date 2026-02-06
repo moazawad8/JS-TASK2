@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index2.css">
+    <title>ريموت تكييف</title>
+</head>
+
+<body>
+
+    <div class="remote" id="remote">
+
+        <div class="screen-container" id="screen">
+            <div class="screen-top">
+                <div class="mode-icon" id="modeIcon">❄</div>
+                <div class="main-info">
+                    <div class="fan-status">FAN <span id="fanSpeed">AUTO</span></div>
+                    <div class="temperature">
+                        <span id="tempDisplay">24</span><span class="unit">°C</span>
+                    </div>
+                </div>
+            </div>
+            <div class="screen-bottom">
+                🕒 <span id="clockDisplay">00:00</span>
+            </div>
+        </div>
+
+        <div class="buttons-area">
+
+            <div class="row row-1" style="justify-content: center; gap: 20px;">
+                <button class="btn power-btn" onclick="togglePower()">⏻</button>
+            </div>
+
+            <div class="row row-2">
+                <button class="btn" onclick="changeTemp(-1)">−</button>
+                <button class="btn" onclick="changeTemp(1)">+</button>
+            </div>
+
+            <div class="row two-btn-row" style="justify-content: space-around;">
+                <button class="btn" onclick="changeFan()">FAN</button>
+                <button class="btn" onclick="changeMode()">MODE</button>
+            </div>
+
+            <div class="row two-btn-row" style="justify-content: space-around;">
+                <button class="btn">CLOCK</button>
+                <button class="btn" onclick="setTimer()">TIMER</button>
+            </div>
+
+            <div class="row">
+                <button class="btn btn-rect">BLOW</button>
+                <button class="btn btn-rect">AUTO</button>
+                <button class="btn btn-rect">LIGHT</button>
+            </div>
+
+            <div class="row">
+                <button class="btn btn-rect">TEMP</button>
+                <button class="btn btn-rect">TURBO</button>
+                <button class="btn btn-rect">SLEEP</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="index2.js"></script>
+
+</body>
+
+</html>
